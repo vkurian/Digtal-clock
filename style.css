@@ -1,0 +1,51 @@
+
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+  
+.container{
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+    background-color:#23A845 ;
+    font-size: xxx-large;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+
+.Hour{
+   
+    color: white;
+}
+
+.MIN{
+   
+    color: whitesmoke;
+}
+
+.SEC{
+ 
+    color: white;
+}
+
+.ie{
+    color: white
+}
+ 
+
+
+/*display: flex;
+width: 1vw;
+height: 1vh;
+width: 100%;
+height: 100%;
+/*height: 170px;
+width: 180px;
+background-color:black ;
+font-size: xxx-large;**/
+
